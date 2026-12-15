@@ -488,7 +488,11 @@
         }
     }
     .book2{
+<<<<<<< HEAD
         width: 481px;
+=======
+        width: 491px;
+>>>>>>> 9f2f847587d760979eb1da296abc462fd06a1746
         height: 445px;
         background-color: #1F2B6C;
         z-index: 1;
@@ -498,14 +502,21 @@
         margin-top: 60px;
         input{
             float: left;
+<<<<<<< HEAD
             width:240px;
+=======
+            width:245px;
+>>>>>>> 9f2f847587d760979eb1da296abc462fd06a1746
             height: 50px;
             color: white;
             background-color: #1F2B6C;
             border: 2px solid #BFD2F8;
             box-sizing: border-box;
             padding-left: 10px;
+<<<<<<< HEAD
             outline: none;
+=======
+>>>>>>> 9f2f847587d760979eb1da296abc462fd06a1746
         }
         select{
             color: white;
@@ -522,6 +533,7 @@
              border: 2px solid #BFD2F8;
             box-sizing: border-box;
         }
+<<<<<<< HEAD
         button{
             background-color: #BFD2F8;
             width: 481px;
@@ -529,6 +541,8 @@
             color: #1F2B6C;
             font-size: 15px;
         }
+=======
+>>>>>>> 9f2f847587d760979eb1da296abc462fd06a1746
     }
 }
  .book::before{
@@ -542,6 +556,7 @@
          width: 100%;
          content: "";
          z-index: 0;
+<<<<<<< HEAD
     }
 .doctor{
     width: 992px;
@@ -892,3 +907,6 @@
         }
     }
 }
+=======
+    }
+>>>>>>> 9f2f847587d760979eb1da296abc462fd06a1746
